@@ -1,0 +1,3238 @@
+[
+  {
+    "object": "weight/000000",
+    "parameters": [
+      "text/layers/0/gdn/query",
+      "text/layers/0/gdn/key",
+      "text/layers/0/gdn/value",
+      "text/layers/0/gdn/z"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      8192,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000001",
+    "parameters": [
+      "text/layers/0/gdn/a_projection",
+      "text/layers/0/gdn/b_projection"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      32,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000002",
+    "parameters": [
+      "text/layers/0/mlp/gate",
+      "text/layers/0/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000003",
+    "parameters": [
+      "text/layers/1/gdn/query",
+      "text/layers/1/gdn/key",
+      "text/layers/1/gdn/value",
+      "text/layers/1/gdn/z"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      8192,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000004",
+    "parameters": [
+      "text/layers/1/gdn/a_projection",
+      "text/layers/1/gdn/b_projection"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      32,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000005",
+    "parameters": [
+      "text/layers/1/mlp/gate",
+      "text/layers/1/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000006",
+    "parameters": [
+      "text/layers/2/gdn/query",
+      "text/layers/2/gdn/key",
+      "text/layers/2/gdn/value",
+      "text/layers/2/gdn/z"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      8192,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000007",
+    "parameters": [
+      "text/layers/2/gdn/a_projection",
+      "text/layers/2/gdn/b_projection"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      32,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000008",
+    "parameters": [
+      "text/layers/2/mlp/gate",
+      "text/layers/2/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000009",
+    "parameters": [
+      "text/layers/3/attention/query",
+      "text/layers/3/attention/key",
+      "text/layers/3/attention/gate",
+      "text/layers/3/attention/value"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      5120,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000010",
+    "parameters": [
+      "text/layers/3/mlp/gate",
+      "text/layers/3/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000011",
+    "parameters": [
+      "text/layers/4/gdn/query",
+      "text/layers/4/gdn/key",
+      "text/layers/4/gdn/value",
+      "text/layers/4/gdn/z"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      8192,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000012",
+    "parameters": [
+      "text/layers/4/gdn/a_projection",
+      "text/layers/4/gdn/b_projection"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      32,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000013",
+    "parameters": [
+      "text/layers/4/mlp/gate",
+      "text/layers/4/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000014",
+    "parameters": [
+      "text/layers/5/gdn/query",
+      "text/layers/5/gdn/key",
+      "text/layers/5/gdn/value",
+      "text/layers/5/gdn/z"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      8192,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000015",
+    "parameters": [
+      "text/layers/5/gdn/a_projection",
+      "text/layers/5/gdn/b_projection"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      32,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000016",
+    "parameters": [
+      "text/layers/5/mlp/gate",
+      "text/layers/5/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000017",
+    "parameters": [
+      "text/layers/6/gdn/query",
+      "text/layers/6/gdn/key",
+      "text/layers/6/gdn/value",
+      "text/layers/6/gdn/z"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      8192,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000018",
+    "parameters": [
+      "text/layers/6/gdn/a_projection",
+      "text/layers/6/gdn/b_projection"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      32,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000019",
+    "parameters": [
+      "text/layers/6/mlp/gate",
+      "text/layers/6/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000020",
+    "parameters": [
+      "text/layers/7/attention/query",
+      "text/layers/7/attention/key",
+      "text/layers/7/attention/gate",
+      "text/layers/7/attention/value"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      5120,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000021",
+    "parameters": [
+      "text/layers/7/mlp/gate",
+      "text/layers/7/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000022",
+    "parameters": [
+      "text/layers/8/gdn/query",
+      "text/layers/8/gdn/key",
+      "text/layers/8/gdn/value",
+      "text/layers/8/gdn/z"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      8192,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000023",
+    "parameters": [
+      "text/layers/8/gdn/a_projection",
+      "text/layers/8/gdn/b_projection"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      32,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000024",
+    "parameters": [
+      "text/layers/8/mlp/gate",
+      "text/layers/8/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000025",
+    "parameters": [
+      "text/layers/9/gdn/query",
+      "text/layers/9/gdn/key",
+      "text/layers/9/gdn/value",
+      "text/layers/9/gdn/z"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      8192,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000026",
+    "parameters": [
+      "text/layers/9/gdn/a_projection",
+      "text/layers/9/gdn/b_projection"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      32,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000027",
+    "parameters": [
+      "text/layers/9/mlp/gate",
+      "text/layers/9/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000028",
+    "parameters": [
+      "text/layers/10/gdn/query",
+      "text/layers/10/gdn/key",
+      "text/layers/10/gdn/value",
+      "text/layers/10/gdn/z"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      8192,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000029",
+    "parameters": [
+      "text/layers/10/gdn/a_projection",
+      "text/layers/10/gdn/b_projection"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      32,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000030",
+    "parameters": [
+      "text/layers/10/mlp/gate",
+      "text/layers/10/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000031",
+    "parameters": [
+      "text/layers/11/attention/query",
+      "text/layers/11/attention/key",
+      "text/layers/11/attention/gate",
+      "text/layers/11/attention/value"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      5120,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000032",
+    "parameters": [
+      "text/layers/11/mlp/gate",
+      "text/layers/11/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000033",
+    "parameters": [
+      "text/layers/12/gdn/query",
+      "text/layers/12/gdn/key",
+      "text/layers/12/gdn/value",
+      "text/layers/12/gdn/z"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      8192,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000034",
+    "parameters": [
+      "text/layers/12/gdn/a_projection",
+      "text/layers/12/gdn/b_projection"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      32,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000035",
+    "parameters": [
+      "text/layers/12/mlp/gate",
+      "text/layers/12/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000036",
+    "parameters": [
+      "text/layers/13/gdn/query",
+      "text/layers/13/gdn/key",
+      "text/layers/13/gdn/value",
+      "text/layers/13/gdn/z"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      8192,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000037",
+    "parameters": [
+      "text/layers/13/gdn/a_projection",
+      "text/layers/13/gdn/b_projection"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      32,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000038",
+    "parameters": [
+      "text/layers/13/mlp/gate",
+      "text/layers/13/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000039",
+    "parameters": [
+      "text/layers/14/gdn/query",
+      "text/layers/14/gdn/key",
+      "text/layers/14/gdn/value",
+      "text/layers/14/gdn/z"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      8192,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000040",
+    "parameters": [
+      "text/layers/14/gdn/a_projection",
+      "text/layers/14/gdn/b_projection"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      32,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000041",
+    "parameters": [
+      "text/layers/14/mlp/gate",
+      "text/layers/14/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000042",
+    "parameters": [
+      "text/layers/15/attention/query",
+      "text/layers/15/attention/key",
+      "text/layers/15/attention/gate",
+      "text/layers/15/attention/value"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      5120,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000043",
+    "parameters": [
+      "text/layers/15/mlp/gate",
+      "text/layers/15/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000044",
+    "parameters": [
+      "text/layers/16/gdn/query",
+      "text/layers/16/gdn/key",
+      "text/layers/16/gdn/value",
+      "text/layers/16/gdn/z"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      8192,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000045",
+    "parameters": [
+      "text/layers/16/gdn/a_projection",
+      "text/layers/16/gdn/b_projection"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      32,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000046",
+    "parameters": [
+      "text/layers/16/mlp/gate",
+      "text/layers/16/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000047",
+    "parameters": [
+      "text/layers/17/gdn/query",
+      "text/layers/17/gdn/key",
+      "text/layers/17/gdn/value",
+      "text/layers/17/gdn/z"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      8192,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000048",
+    "parameters": [
+      "text/layers/17/gdn/a_projection",
+      "text/layers/17/gdn/b_projection"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      32,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000049",
+    "parameters": [
+      "text/layers/17/mlp/gate",
+      "text/layers/17/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000050",
+    "parameters": [
+      "text/layers/18/gdn/query",
+      "text/layers/18/gdn/key",
+      "text/layers/18/gdn/value",
+      "text/layers/18/gdn/z"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      8192,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000051",
+    "parameters": [
+      "text/layers/18/gdn/a_projection",
+      "text/layers/18/gdn/b_projection"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      32,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000052",
+    "parameters": [
+      "text/layers/18/mlp/gate",
+      "text/layers/18/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000053",
+    "parameters": [
+      "text/layers/19/attention/query",
+      "text/layers/19/attention/key",
+      "text/layers/19/attention/gate",
+      "text/layers/19/attention/value"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      5120,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000054",
+    "parameters": [
+      "text/layers/19/mlp/gate",
+      "text/layers/19/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000055",
+    "parameters": [
+      "text/layers/20/gdn/query",
+      "text/layers/20/gdn/key",
+      "text/layers/20/gdn/value",
+      "text/layers/20/gdn/z"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      8192,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000056",
+    "parameters": [
+      "text/layers/20/gdn/a_projection",
+      "text/layers/20/gdn/b_projection"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      32,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000057",
+    "parameters": [
+      "text/layers/20/mlp/gate",
+      "text/layers/20/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000058",
+    "parameters": [
+      "text/layers/21/gdn/query",
+      "text/layers/21/gdn/key",
+      "text/layers/21/gdn/value",
+      "text/layers/21/gdn/z"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      8192,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000059",
+    "parameters": [
+      "text/layers/21/gdn/a_projection",
+      "text/layers/21/gdn/b_projection"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      32,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000060",
+    "parameters": [
+      "text/layers/21/mlp/gate",
+      "text/layers/21/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000061",
+    "parameters": [
+      "text/layers/22/gdn/query",
+      "text/layers/22/gdn/key",
+      "text/layers/22/gdn/value",
+      "text/layers/22/gdn/z"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      8192,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000062",
+    "parameters": [
+      "text/layers/22/gdn/a_projection",
+      "text/layers/22/gdn/b_projection"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      32,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000063",
+    "parameters": [
+      "text/layers/22/mlp/gate",
+      "text/layers/22/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000064",
+    "parameters": [
+      "text/layers/23/attention/query",
+      "text/layers/23/attention/key",
+      "text/layers/23/attention/gate",
+      "text/layers/23/attention/value"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      5120,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000065",
+    "parameters": [
+      "text/layers/23/mlp/gate",
+      "text/layers/23/mlp/up"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      7168,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000066",
+    "parameters": [
+      "text/token_embedding"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      248320,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000067",
+    "parameters": [
+      "text/output_head"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      248320,
+      1024
+    ]
+  },
+  {
+    "object": "weight/000068",
+    "parameters": [
+      "text/final_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000069",
+    "parameters": [
+      "text/layers/0/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000070",
+    "parameters": [
+      "text/layers/0/gdn/a_log"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000071",
+    "parameters": [
+      "text/layers/0/gdn/dt_bias"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000072",
+    "parameters": [
+      "text/layers/0/gdn/convolution"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      4,
+      6144
+    ]
+  },
+  {
+    "object": "weight/000073",
+    "parameters": [
+      "text/layers/0/gdn/norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      128
+    ]
+  },
+  {
+    "object": "weight/000074",
+    "parameters": [
+      "text/layers/0/gdn/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000075",
+    "parameters": [
+      "text/layers/0/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000076",
+    "parameters": [
+      "text/layers/0/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000077",
+    "parameters": [
+      "text/layers/1/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000078",
+    "parameters": [
+      "text/layers/1/gdn/a_log"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000079",
+    "parameters": [
+      "text/layers/1/gdn/dt_bias"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000080",
+    "parameters": [
+      "text/layers/1/gdn/convolution"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      4,
+      6144
+    ]
+  },
+  {
+    "object": "weight/000081",
+    "parameters": [
+      "text/layers/1/gdn/norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      128
+    ]
+  },
+  {
+    "object": "weight/000082",
+    "parameters": [
+      "text/layers/1/gdn/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000083",
+    "parameters": [
+      "text/layers/1/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000084",
+    "parameters": [
+      "text/layers/1/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000085",
+    "parameters": [
+      "text/layers/2/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000086",
+    "parameters": [
+      "text/layers/2/gdn/a_log"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000087",
+    "parameters": [
+      "text/layers/2/gdn/dt_bias"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000088",
+    "parameters": [
+      "text/layers/2/gdn/convolution"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      4,
+      6144
+    ]
+  },
+  {
+    "object": "weight/000089",
+    "parameters": [
+      "text/layers/2/gdn/norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      128
+    ]
+  },
+  {
+    "object": "weight/000090",
+    "parameters": [
+      "text/layers/2/gdn/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000091",
+    "parameters": [
+      "text/layers/2/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000092",
+    "parameters": [
+      "text/layers/2/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000093",
+    "parameters": [
+      "text/layers/3/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000094",
+    "parameters": [
+      "text/layers/3/attention/query_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      256
+    ]
+  },
+  {
+    "object": "weight/000095",
+    "parameters": [
+      "text/layers/3/attention/key_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      256
+    ]
+  },
+  {
+    "object": "weight/000096",
+    "parameters": [
+      "text/layers/3/attention/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000097",
+    "parameters": [
+      "text/layers/3/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000098",
+    "parameters": [
+      "text/layers/3/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000099",
+    "parameters": [
+      "text/layers/4/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000100",
+    "parameters": [
+      "text/layers/4/gdn/a_log"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000101",
+    "parameters": [
+      "text/layers/4/gdn/dt_bias"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000102",
+    "parameters": [
+      "text/layers/4/gdn/convolution"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      4,
+      6144
+    ]
+  },
+  {
+    "object": "weight/000103",
+    "parameters": [
+      "text/layers/4/gdn/norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      128
+    ]
+  },
+  {
+    "object": "weight/000104",
+    "parameters": [
+      "text/layers/4/gdn/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000105",
+    "parameters": [
+      "text/layers/4/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000106",
+    "parameters": [
+      "text/layers/4/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000107",
+    "parameters": [
+      "text/layers/5/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000108",
+    "parameters": [
+      "text/layers/5/gdn/a_log"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000109",
+    "parameters": [
+      "text/layers/5/gdn/dt_bias"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000110",
+    "parameters": [
+      "text/layers/5/gdn/convolution"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      4,
+      6144
+    ]
+  },
+  {
+    "object": "weight/000111",
+    "parameters": [
+      "text/layers/5/gdn/norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      128
+    ]
+  },
+  {
+    "object": "weight/000112",
+    "parameters": [
+      "text/layers/5/gdn/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000113",
+    "parameters": [
+      "text/layers/5/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000114",
+    "parameters": [
+      "text/layers/5/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000115",
+    "parameters": [
+      "text/layers/6/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000116",
+    "parameters": [
+      "text/layers/6/gdn/a_log"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000117",
+    "parameters": [
+      "text/layers/6/gdn/dt_bias"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000118",
+    "parameters": [
+      "text/layers/6/gdn/convolution"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      4,
+      6144
+    ]
+  },
+  {
+    "object": "weight/000119",
+    "parameters": [
+      "text/layers/6/gdn/norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      128
+    ]
+  },
+  {
+    "object": "weight/000120",
+    "parameters": [
+      "text/layers/6/gdn/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000121",
+    "parameters": [
+      "text/layers/6/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000122",
+    "parameters": [
+      "text/layers/6/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000123",
+    "parameters": [
+      "text/layers/7/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000124",
+    "parameters": [
+      "text/layers/7/attention/query_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      256
+    ]
+  },
+  {
+    "object": "weight/000125",
+    "parameters": [
+      "text/layers/7/attention/key_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      256
+    ]
+  },
+  {
+    "object": "weight/000126",
+    "parameters": [
+      "text/layers/7/attention/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000127",
+    "parameters": [
+      "text/layers/7/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000128",
+    "parameters": [
+      "text/layers/7/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000129",
+    "parameters": [
+      "text/layers/8/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000130",
+    "parameters": [
+      "text/layers/8/gdn/a_log"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000131",
+    "parameters": [
+      "text/layers/8/gdn/dt_bias"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000132",
+    "parameters": [
+      "text/layers/8/gdn/convolution"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      4,
+      6144
+    ]
+  },
+  {
+    "object": "weight/000133",
+    "parameters": [
+      "text/layers/8/gdn/norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      128
+    ]
+  },
+  {
+    "object": "weight/000134",
+    "parameters": [
+      "text/layers/8/gdn/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000135",
+    "parameters": [
+      "text/layers/8/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000136",
+    "parameters": [
+      "text/layers/8/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000137",
+    "parameters": [
+      "text/layers/9/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000138",
+    "parameters": [
+      "text/layers/9/gdn/a_log"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000139",
+    "parameters": [
+      "text/layers/9/gdn/dt_bias"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000140",
+    "parameters": [
+      "text/layers/9/gdn/convolution"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      4,
+      6144
+    ]
+  },
+  {
+    "object": "weight/000141",
+    "parameters": [
+      "text/layers/9/gdn/norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      128
+    ]
+  },
+  {
+    "object": "weight/000142",
+    "parameters": [
+      "text/layers/9/gdn/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000143",
+    "parameters": [
+      "text/layers/9/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000144",
+    "parameters": [
+      "text/layers/9/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000145",
+    "parameters": [
+      "text/layers/10/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000146",
+    "parameters": [
+      "text/layers/10/gdn/a_log"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000147",
+    "parameters": [
+      "text/layers/10/gdn/dt_bias"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000148",
+    "parameters": [
+      "text/layers/10/gdn/convolution"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      4,
+      6144
+    ]
+  },
+  {
+    "object": "weight/000149",
+    "parameters": [
+      "text/layers/10/gdn/norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      128
+    ]
+  },
+  {
+    "object": "weight/000150",
+    "parameters": [
+      "text/layers/10/gdn/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000151",
+    "parameters": [
+      "text/layers/10/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000152",
+    "parameters": [
+      "text/layers/10/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000153",
+    "parameters": [
+      "text/layers/11/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000154",
+    "parameters": [
+      "text/layers/11/attention/query_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      256
+    ]
+  },
+  {
+    "object": "weight/000155",
+    "parameters": [
+      "text/layers/11/attention/key_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      256
+    ]
+  },
+  {
+    "object": "weight/000156",
+    "parameters": [
+      "text/layers/11/attention/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000157",
+    "parameters": [
+      "text/layers/11/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000158",
+    "parameters": [
+      "text/layers/11/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000159",
+    "parameters": [
+      "text/layers/12/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000160",
+    "parameters": [
+      "text/layers/12/gdn/a_log"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000161",
+    "parameters": [
+      "text/layers/12/gdn/dt_bias"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000162",
+    "parameters": [
+      "text/layers/12/gdn/convolution"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      4,
+      6144
+    ]
+  },
+  {
+    "object": "weight/000163",
+    "parameters": [
+      "text/layers/12/gdn/norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      128
+    ]
+  },
+  {
+    "object": "weight/000164",
+    "parameters": [
+      "text/layers/12/gdn/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000165",
+    "parameters": [
+      "text/layers/12/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000166",
+    "parameters": [
+      "text/layers/12/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000167",
+    "parameters": [
+      "text/layers/13/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000168",
+    "parameters": [
+      "text/layers/13/gdn/a_log"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000169",
+    "parameters": [
+      "text/layers/13/gdn/dt_bias"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000170",
+    "parameters": [
+      "text/layers/13/gdn/convolution"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      4,
+      6144
+    ]
+  },
+  {
+    "object": "weight/000171",
+    "parameters": [
+      "text/layers/13/gdn/norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      128
+    ]
+  },
+  {
+    "object": "weight/000172",
+    "parameters": [
+      "text/layers/13/gdn/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000173",
+    "parameters": [
+      "text/layers/13/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000174",
+    "parameters": [
+      "text/layers/13/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000175",
+    "parameters": [
+      "text/layers/14/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000176",
+    "parameters": [
+      "text/layers/14/gdn/a_log"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000177",
+    "parameters": [
+      "text/layers/14/gdn/dt_bias"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000178",
+    "parameters": [
+      "text/layers/14/gdn/convolution"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      4,
+      6144
+    ]
+  },
+  {
+    "object": "weight/000179",
+    "parameters": [
+      "text/layers/14/gdn/norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      128
+    ]
+  },
+  {
+    "object": "weight/000180",
+    "parameters": [
+      "text/layers/14/gdn/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000181",
+    "parameters": [
+      "text/layers/14/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000182",
+    "parameters": [
+      "text/layers/14/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000183",
+    "parameters": [
+      "text/layers/15/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000184",
+    "parameters": [
+      "text/layers/15/attention/query_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      256
+    ]
+  },
+  {
+    "object": "weight/000185",
+    "parameters": [
+      "text/layers/15/attention/key_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      256
+    ]
+  },
+  {
+    "object": "weight/000186",
+    "parameters": [
+      "text/layers/15/attention/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000187",
+    "parameters": [
+      "text/layers/15/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000188",
+    "parameters": [
+      "text/layers/15/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000189",
+    "parameters": [
+      "text/layers/16/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000190",
+    "parameters": [
+      "text/layers/16/gdn/a_log"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000191",
+    "parameters": [
+      "text/layers/16/gdn/dt_bias"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000192",
+    "parameters": [
+      "text/layers/16/gdn/convolution"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      4,
+      6144
+    ]
+  },
+  {
+    "object": "weight/000193",
+    "parameters": [
+      "text/layers/16/gdn/norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      128
+    ]
+  },
+  {
+    "object": "weight/000194",
+    "parameters": [
+      "text/layers/16/gdn/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000195",
+    "parameters": [
+      "text/layers/16/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000196",
+    "parameters": [
+      "text/layers/16/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000197",
+    "parameters": [
+      "text/layers/17/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000198",
+    "parameters": [
+      "text/layers/17/gdn/a_log"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000199",
+    "parameters": [
+      "text/layers/17/gdn/dt_bias"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000200",
+    "parameters": [
+      "text/layers/17/gdn/convolution"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      4,
+      6144
+    ]
+  },
+  {
+    "object": "weight/000201",
+    "parameters": [
+      "text/layers/17/gdn/norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      128
+    ]
+  },
+  {
+    "object": "weight/000202",
+    "parameters": [
+      "text/layers/17/gdn/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000203",
+    "parameters": [
+      "text/layers/17/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000204",
+    "parameters": [
+      "text/layers/17/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000205",
+    "parameters": [
+      "text/layers/18/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000206",
+    "parameters": [
+      "text/layers/18/gdn/a_log"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000207",
+    "parameters": [
+      "text/layers/18/gdn/dt_bias"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000208",
+    "parameters": [
+      "text/layers/18/gdn/convolution"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      4,
+      6144
+    ]
+  },
+  {
+    "object": "weight/000209",
+    "parameters": [
+      "text/layers/18/gdn/norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      128
+    ]
+  },
+  {
+    "object": "weight/000210",
+    "parameters": [
+      "text/layers/18/gdn/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000211",
+    "parameters": [
+      "text/layers/18/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000212",
+    "parameters": [
+      "text/layers/18/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000213",
+    "parameters": [
+      "text/layers/19/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000214",
+    "parameters": [
+      "text/layers/19/attention/query_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      256
+    ]
+  },
+  {
+    "object": "weight/000215",
+    "parameters": [
+      "text/layers/19/attention/key_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      256
+    ]
+  },
+  {
+    "object": "weight/000216",
+    "parameters": [
+      "text/layers/19/attention/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000217",
+    "parameters": [
+      "text/layers/19/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000218",
+    "parameters": [
+      "text/layers/19/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000219",
+    "parameters": [
+      "text/layers/20/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000220",
+    "parameters": [
+      "text/layers/20/gdn/a_log"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000221",
+    "parameters": [
+      "text/layers/20/gdn/dt_bias"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000222",
+    "parameters": [
+      "text/layers/20/gdn/convolution"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      4,
+      6144
+    ]
+  },
+  {
+    "object": "weight/000223",
+    "parameters": [
+      "text/layers/20/gdn/norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      128
+    ]
+  },
+  {
+    "object": "weight/000224",
+    "parameters": [
+      "text/layers/20/gdn/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000225",
+    "parameters": [
+      "text/layers/20/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000226",
+    "parameters": [
+      "text/layers/20/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000227",
+    "parameters": [
+      "text/layers/21/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000228",
+    "parameters": [
+      "text/layers/21/gdn/a_log"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000229",
+    "parameters": [
+      "text/layers/21/gdn/dt_bias"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000230",
+    "parameters": [
+      "text/layers/21/gdn/convolution"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      4,
+      6144
+    ]
+  },
+  {
+    "object": "weight/000231",
+    "parameters": [
+      "text/layers/21/gdn/norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      128
+    ]
+  },
+  {
+    "object": "weight/000232",
+    "parameters": [
+      "text/layers/21/gdn/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000233",
+    "parameters": [
+      "text/layers/21/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000234",
+    "parameters": [
+      "text/layers/21/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000235",
+    "parameters": [
+      "text/layers/22/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000236",
+    "parameters": [
+      "text/layers/22/gdn/a_log"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000237",
+    "parameters": [
+      "text/layers/22/gdn/dt_bias"
+    ],
+    "method": "cast_direct",
+    "format": "fp32",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      16
+    ]
+  },
+  {
+    "object": "weight/000238",
+    "parameters": [
+      "text/layers/22/gdn/convolution"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      4,
+      6144
+    ]
+  },
+  {
+    "object": "weight/000239",
+    "parameters": [
+      "text/layers/22/gdn/norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      128
+    ]
+  },
+  {
+    "object": "weight/000240",
+    "parameters": [
+      "text/layers/22/gdn/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000241",
+    "parameters": [
+      "text/layers/22/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000242",
+    "parameters": [
+      "text/layers/22/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  },
+  {
+    "object": "weight/000243",
+    "parameters": [
+      "text/layers/23/input_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000244",
+    "parameters": [
+      "text/layers/23/attention/query_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      256
+    ]
+  },
+  {
+    "object": "weight/000245",
+    "parameters": [
+      "text/layers/23/attention/key_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      256
+    ]
+  },
+  {
+    "object": "weight/000246",
+    "parameters": [
+      "text/layers/23/attention/output"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "object": "weight/000247",
+    "parameters": [
+      "text/layers/23/post_attention_norm"
+    ],
+    "method": "cast_direct",
+    "format": "bf16",
+    "layout": "contiguous_le_v1",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "object": "weight/000248",
+    "parameters": [
+      "text/layers/23/mlp/down"
+    ],
+    "method": "import_encoded",
+    "format": "gguf_q8_0",
+    "layout": "gguf_blocks_v1",
+    "shape": [
+      1024,
+      3584
+    ]
+  }
+]
